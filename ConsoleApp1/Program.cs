@@ -10,10 +10,10 @@ namespace ConsoleApp1
     {
         static void Main(string[] args)
         {
-            Carranza();
+            ejer3();
             Console.ReadKey();
         }
-        static void Carranza()
+        static void ejer1()
         {
             string nombre, carrera;
 
@@ -26,6 +26,26 @@ namespace ConsoleApp1
             Console.WriteLine($"\n hola {nombre}, bienvenido al curso de {carrera}");
             
 
+        }
+        static void ejer2()
+        {
+            Console.WriteLine("\"jharley\"");
+
+        }
+        static void ejer3()
+        {
+            Console.Write("ingrese x: ");
+                int x = int.Parse(Console.ReadLine());
+
+            Console.Write("ingrese y: ");
+                int y = Convert.ToInt32(Console.ReadLine()); 
+            int sum = x + y;
+            double divi = x / y;
+
+            Console.WriteLine("\nSuma: " + (x+y));
+            Console.WriteLine("resta: " + (x - y));
+            Console.WriteLine("multi: " + (x * y));
+            Console.WriteLine("divi: " + divi ); 
         }
     }
 }
